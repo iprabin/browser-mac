@@ -4,14 +4,16 @@ A fast, native macOS web browser with vertical tabs, spaces, split view and a co
 
 ## Download
 
-Get the latest `Browser-<version>.dmg` from [Releases](../../releases/latest).
+Get the latest `Lucent-<version>.dmg` from [Releases](../../releases/latest).
 
 **Requirements:** a Mac with Apple silicon, macOS 26 or later.
 
 ## Install
 
-1. Open the DMG and drag **Browser** to **Applications**.
-2. Open it. The app file is called Browser, and the app itself is called Lucent. It is signed and notarized by Apple, so it opens normally.
+1. Open the DMG and drag **Lucent** to **Applications**.
+2. Open Lucent. It is signed and notarized by Apple, so it opens normally.
+
+**Updating from 1.2 or older:** the app file used to be called Browser. Quit it and delete **Browser** from Applications after installing Lucent. Your tabs, history and settings stay.
 
 ## What is in this build
 
