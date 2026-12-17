@@ -11,14 +11,7 @@ Get the latest `Browser-<version>.dmg` from [Releases](../../releases/latest).
 ## Install
 
 1. Open the DMG and drag **Browser** to **Applications**.
-2. Open Browser. macOS will say it cannot verify the app, because this build is not notarized by Apple.
-3. Open **System Settings > Privacy & Security**, scroll down, and click **Open Anyway** next to the Browser message. Confirm once; after that it opens normally.
-
-If you prefer the Terminal, this does the same thing:
-
-```sh
-xattr -dr com.apple.quarantine /Applications/Browser.app
-```
+2. Open Browser. It is signed and notarized by Apple, so it opens normally.
 
 ## What is in this build
 
@@ -27,8 +20,7 @@ xattr -dr com.apple.quarantine /Applications/Browser.app
 - Built-in ad blocking, reader mode, downloads, history, bookmarks and reading list
 - A command bar for tabs, history, search and actions
 - New tabs open from a prewarmed web view, links and typed addresses are preconnected, and background tabs unused for an hour give their memory back
-
-Not in this build: iCloud tab sync and tabs from other devices. Those need an Apple-signed build.
+- iCloud sync, including tabs from your other devices that use the same iCloud account
 
 ## Notes
 
